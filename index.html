@@ -338,7 +338,7 @@ form .book,.done .book{width:100%}
       <p class="status" data-status><i></i><span></span></p>
       <div class="acts">
         <a class="btn book" href="#book" data-t="book">Book a visit</a>
-        <a class="btn" data-call href="tel:+91__________"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-call"/></svg><span data-t="call">Call</span></a>
+        <a class="btn" data-call href="tel:+917892489273"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-call"/></svg><span data-t="call">Call</span></a>
       </div>
     </div>
     <div class="day">
@@ -442,7 +442,7 @@ form .book,.done .book{width:100%}
 </footer>
 
 <div class="bar" id="bar" role="group" aria-label="Contact">
-  <a class="btn" data-call href="tel:+91__________"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-call"/></svg><span data-t="call">Call</span></a>
+  <a class="btn" data-call href="tel:+917892489273"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-call"/></svg><span data-t="call">Call</span></a>
   <a class="btn" data-wa href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
   <a class="btn book" href="#book" data-t="bookShort">Book</a>
 </div>
@@ -476,7 +476,7 @@ form .book,.done .book{width:100%}
   <symbol id="i-dir" viewBox="0 0 24 24"><path d="M21 3L3 10.500l7.500 3L13.500 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
-<noscript><div class="wrap sec"><p><b>Demo Dental Clinic</b>, Vidyanagar, Hubli, Karnataka. Monday to Saturday, 10:00 am to 1:30 pm and 5:00 pm to 8:30 pm. Sunday closed. Phone and WhatsApp: +91 __________.</p></div></noscript>
+<noscript><div class="wrap sec"><p><b>Demo Dental Clinic</b>, Vidyanagar, Hubli, Karnataka. Monday to Saturday, 10:00 am to 1:30 pm and 5:00 pm to 8:30 pm. Sunday closed. Phone and WhatsApp: +91 78924 89273.</p></div></noscript>
 
 <!-- Sample clinic photos, built into the file. Free to use, no credit required:
   room, chair: Daniel Frank, StockSnap (CC0)   stocksnap.io/photo/chair-dentist-3J10QN5PTS, stocksnap.io/photo/chair-dentist-N79O15BH30
@@ -500,7 +500,7 @@ const WEEKDAY = [["10:00","13:30"],["17:00","20:30"]];       // 24-hour opening 
 const CONFIG = {
   name:  { en:"Demo Dental Clinic", kn:"ಡೆಮೊ ಡೆಂಟಲ್ ಕ್ಲಿನಿಕ್" },
   area:  { en:"Vidyanagar, Hubli, Karnataka", kn:"ವಿದ್ಯಾನಗರ, ಹುಬ್ಬಳ್ಳಿ, ಕರ್ನಾಟಕ" },
-  phone: "91__________",            // country code + number, digits only. Used for calls and WhatsApp.
+  phone: "917892489273",            // country code + number, digits only. Used for calls and WhatsApp.
   mapsQuery: "Vidyanagar, Hubli",   // best: "Clinic name, full address"
   embedMap: true,                   // shows Google Maps where it is allowed, else the location card
   timeZone: "Asia/Kolkata",
@@ -792,7 +792,7 @@ function message(v){
   return [T("mHello"),"",`${T("mName")}: ${v.name.trim()}`,`${T("fTreat")}: ${L(tx.name)}`,`${T("fDate")}: ${longDate(v.date)}`,`${T("fTime")}: ${clock(v.time)}`,
     ...(v.note.trim()?[`${T("mNote")}: ${v.note.trim()}`]:[]),"",T("mEnd")].join("\n");
 }
-// While the number is still 91__________, WhatsApp asks which chat to use, so the demo can be tried.
+// If CONFIG.phone is not a full number, WhatsApp asks which chat to use, so the demo can be tried.
 const waLink = text => `https://wa.me/${isDemoPhone?"":CONFIG.phone}?text=${encodeURIComponent(text)}`;
 
 /* ============================================================
